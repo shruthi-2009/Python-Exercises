@@ -7,7 +7,8 @@ products = [101, 102, 103, 101, 104, 102, 105, 101]
 lst=[]
 new=[]
 for i in products:
-    if products.count(i)>1:
-        if i not in lst:
-            lst.append(i)
+    if i not in lst:
+        lst.append(i)
 print(lst)
+
+

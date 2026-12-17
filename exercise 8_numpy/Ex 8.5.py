@@ -22,9 +22,9 @@ c=np.append(c,[[18, 20, 22, 24]],axis=0)
 print(c.shape)
 
 #d) Insert a new day's readings [16, 24, 12, 32, 20, 25] into the updated dataset.
-updated = np.append(updated, [[16], [24], [12], [32], [20], [20]], axis=1)
+c = np.append(c, [[16], [24], [12], [32], [20], [25]], axis=1)
 print("After adding new day:")
-print(updated)
+print(c)
 
 #e) Remove the records of the third household from the original dataset and display the resulting array.
 c = np.delete(c,2,axis=0)

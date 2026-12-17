@@ -7,7 +7,7 @@ while(s):
     if s.startswith("#"):
         s=f1.readline()
     else:
-        f2.write(s)
+        f2.write(s.strip())
         s=f1.readline()
 f2.close()
 f=open("recordcode.txt", "r")
